@@ -1,7 +1,8 @@
 const app = require("./app");
+const user = require("./model/user.model");
+const role = require("./model/role.model");
 const sequelize = require("./config/database");
 require("dotenv").config();
-const user = require("../backend/model/user.model");
 
 PORT = process.env.PORT;
 
