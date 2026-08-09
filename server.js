@@ -1,6 +1,7 @@
 const app = require("./app");
 const user = require("./model/user.model");
 const role = require("./model/role.model");
+const permission = require("./model/permission.model");
 const sequelize = require("./config/database");
 require("dotenv").config();
 
