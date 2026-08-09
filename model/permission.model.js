@@ -1,5 +1,6 @@
 const { DataTypes, Model } = require("sequelize");
 const sequelize = require("../config/database");
+const Role = require("./role.model");
 
 const Permission = sequelize.define(
   "Permission",
@@ -17,5 +18,8 @@ const Permission = sequelize.define(
   },
   { timestamps: true },
 );
+
+Role.belongsToMany(Permission, { through: "Roles_Has_Permissions" });
+Permission.belongsToMany(Role, { through: "Roles_Has_Permissions" });
 
 module.exports = Permission;
